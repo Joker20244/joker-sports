@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-04T05:27:10Z",
+ "generatedAtUtc": "2026-12-05T13:37:06Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 72
+  "matches": 89
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -50,208 +50,6 @@
  "errors": [],
  "matches": [
   {
-   "id": "espn-401884718",
-   "league": {
-    "slug": "ger.1",
-    "name": "Bundesliga",
-    "nameAr": "الدوري الألماني"
-   },
-   "kickoffUtc": "2026-12-04T19:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Bayern Munich",
-    "nameAr": "بايرن ميونخ",
-    "abbr": "MUN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "SC Paderborn 07",
-    "nameAr": null,
-    "abbr": "SCP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Allianz Arena",
-   "broadcasts": [
-    {
-     "media": "Fandango",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204&limit=200"
-   }
-  },
-  {
-   "id": "espn-401874984",
-   "league": {
-    "slug": "ita.1",
-    "name": "Serie A",
-    "nameAr": "الدوري الإيطالي"
-   },
-   "kickoffUtc": "2026-12-04T19:45Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Bologna",
-    "nameAr": null,
-    "abbr": "BOL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "AS Roma",
-    "nameAr": null,
-    "abbr": "ROMA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Renato Dall'Ara",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261204&limit=200"
-   }
-  },
-  {
-   "id": "espn-401876378",
-   "league": {
-    "slug": "fra.1",
-    "name": "Ligue 1",
-    "nameAr": "الدوري الفرنسي"
-   },
-   "kickoffUtc": "2026-12-04T19:45Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Toulouse",
-    "nameAr": null,
-    "abbr": "TOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Paris Saint-Germain",
-    "nameAr": "باريس سان جيرمان",
-    "abbr": "PSG",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Stadium Municipal de Toulouse",
-   "broadcasts": [
-    {
-     "media": "beIn Sports",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261204&limit=200"
-   }
-  },
-  {
-   "id": "espn-401882786",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-04T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Alavés",
-    "nameAr": null,
-    "abbr": "ALA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Espanyol",
-    "nameAr": "إسبانيول",
-    "abbr": "ESP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Mendizorrotza",
-   "broadcasts": [
-    {
-     "media": "ESPN Deportes",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261204&limit=200"
-   }
-  },
-  {
    "id": "espn-401879213",
    "league": {
     "slug": "eng.1",
@@ -260,8 +58,8 @@
    },
    "kickoffUtc": "2026-12-05T12:30Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "46'",
     "completed": false
    },
    "home": {
@@ -269,7 +67,7 @@
     "nameAr": "تشيلسي",
     "abbr": "CHE",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "score": "0",
+    "score": "1",
     "winner": false,
     "favorite": false
    },
@@ -294,7 +92,252 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Emiliano Martínez",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Levi Colwill",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Josh Acheampong",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "34"
+     },
+     {
+      "name": "Pep Chavarría",
+      "position": "LB",
+      "starter": true,
+      "shirt": "29"
+     },
+     {
+      "name": "Marco Palestra",
+      "position": "RB",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Morgan Rogers",
+      "position": "AM",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Romeo Lavia",
+      "position": "LM",
+      "starter": true,
+      "shirt": "45"
+     },
+     {
+      "name": "Moisés Caicedo",
+      "position": "RM",
+      "starter": true,
+      "shirt": "25"
+     },
+     {
+      "name": "Danny Welbeck",
+      "position": "F",
+      "starter": true,
+      "shirt": "18"
+     },
+     {
+      "name": "Pedro Neto",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Cole Palmer",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Valentín Barco",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "4"
+     },
+     {
+      "name": "Mike Penders",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "39"
+     },
+     {
+      "name": "Jamie Gittens",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     },
+     {
+      "name": "Emmanuel Emegha",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Estêvão",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "41"
+     },
+     {
+      "name": "Jordan Henderson",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Geovany Quenda",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     },
+     {
+      "name": "Malo Gusto",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Wesley Fofana",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     }
+    ],
+    "away": [
+     {
+      "name": "Alisson Becker",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Virgil van Dijk",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Jérémy Jacquet",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Milos Kerkez",
+      "position": "LB",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Ronald Araujo",
+      "position": "RB",
+      "starter": true,
+      "shirt": "33"
+     },
+     {
+      "name": "Florian Wirtz",
+      "position": "AM",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Dominik Szoboszlai",
+      "position": "LM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Alexis Mac Allister",
+      "position": "RM",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Alexander Isak",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Bradley Barcola",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "29"
+     },
+     {
+      "name": "Víctor Muñoz",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Trey Nyoni",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "42"
+     },
+     {
+      "name": "Kostas Tsimikas",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Rio Ngumoha",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "73"
+     },
+     {
+      "name": "James McConnell",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "53"
+     },
+     {
+      "name": "Giorgi Mamardashvili",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "25"
+     },
+     {
+      "name": "Federico Chiesa",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Lewis Koumas",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "67"
+     },
+     {
+      "name": "Joe Gomez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
+     },
+     {
+      "name": "Luke Chambers",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "44"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205&limit=200"
@@ -309,8 +352,8 @@
    },
    "kickoffUtc": "2026-12-05T13:00Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "37'",
     "completed": false
    },
    "home": {
@@ -318,7 +361,7 @@
     "nameAr": null,
     "abbr": "RAC",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "score": "0",
+    "score": "1",
     "winner": false,
     "favorite": false
    },
@@ -349,7 +392,288 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Julen Agirrezabala",
+      "position": "G",
+      "starter": true,
+      "shirt": "13"
+     },
+     {
+      "name": "Jeanuël Belocian",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Pedro Felipe ",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "22"
+     },
+     {
+      "name": "Jorge Salinas",
+      "position": "LB",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Pablo Ramon",
+      "position": "RB",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Sergio Canales",
+      "position": "AM",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Iván Martín",
+      "position": "LM",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Matteo Prati",
+      "position": "RM",
+      "starter": true,
+      "shirt": "18"
+     },
+     {
+      "name": "Yassir Zabiri",
+      "position": "F",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "Iñigo Vicente",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Iker Luque",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "André Almeida",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "Íñigo Sainz",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Asier Villalibre",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "12"
+     },
+     {
+      "name": "Juan Carlos Arana",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Facundo González",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Giorgi Guliashvili",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Jorge Castellanos Del Olmo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "33"
+     },
+     {
+      "name": "Andrés Vallecillo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "29"
+     },
+     {
+      "name": "Aarón Martín",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     },
+     {
+      "name": "Hugo Pérez Sañudo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "38"
+     },
+     {
+      "name": "Simon Eriksson",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "1"
+     },
+     {
+      "name": "Manu",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "4"
+     }
+    ],
+    "away": [
+     {
+      "name": "Leo Román",
+      "position": "G",
+      "starter": true,
+      "shirt": "13"
+     },
+     {
+      "name": "Miguel Loureiro",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "15"
+     },
+     {
+      "name": "José María Giménez",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Giacomo Quagliata",
+      "position": "LB",
+      "starter": true,
+      "shirt": "12"
+     },
+     {
+      "name": "Adrià Altimira",
+      "position": "RB",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Marc Casadó",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Lorenzo Amatucci",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "16"
+     },
+     {
+      "name": "Mario Soriano Carreno",
+      "position": "LM",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "David Mella",
+      "position": "RM",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Pierre-Emerick Aubameyang",
+      "position": "CF-L",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Bil Nsongo",
+      "position": "CF-R",
+      "starter": true,
+      "shirt": "32"
+     },
+     {
+      "name": "Zakaria Eddahchouri",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Yeremay Hernández",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Adama Traoré",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "24"
+     },
+     {
+      "name": "Lucas Noubi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "4"
+     },
+     {
+      "name": "Riki Rodríguez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Álvaro Fernández",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "25"
+     },
+     {
+      "name": "Angeliño",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Jonathan Asp Jensen",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Diego Villares",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "Arnau Comas",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     },
+     {
+      "name": "Ximo Navarro",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     },
+     {
+      "name": "Luismi Cruz",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "19"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261205&limit=200"
@@ -398,7 +722,306 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Demba Thiam",
+      "position": "G",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Jan Ziólkowski",
+      "position": "CD",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Lorenzo Lucchesi",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Eddy Kouadio",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "60"
+     },
+     {
+      "name": "Matteo Pessina",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "32"
+     },
+     {
+      "name": "Leonardo Colombo",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "Ricardo Mangas",
+      "position": "LM",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Samuele Birindelli",
+      "position": "RM",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Gustavo Varela",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Jay Robinson",
+      "position": "CF-L",
+      "starter": true,
+      "shirt": "46"
+     },
+     {
+      "name": "Dany Mota",
+      "position": "CF-R",
+      "starter": true,
+      "shirt": "47"
+     },
+     {
+      "name": "Idrissa Touré",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Andrea Colpani",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "28"
+     },
+     {
+      "name": "Michael Folorunsho",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "90"
+     },
+     {
+      "name": "Patrick Cutrone",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Manga Foe Ondoa",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "Aljaz Strajnar",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "43"
+     },
+     {
+      "name": "Exequiel Zeballos",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Saba Goglichidze",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
+     },
+     {
+      "name": "Noel Törnqvist",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "1"
+     },
+     {
+      "name": "Andrea Carboni",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "44"
+     },
+     {
+      "name": "Mathis Mout",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "80"
+     },
+     {
+      "name": "Yvan Maye",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Adam Bakoune",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "24"
+     }
+    ],
+    "away": [
+     {
+      "name": "Jean Butez",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Trevoh Chalobah",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "99"
+     },
+     {
+      "name": "Jacobo Ramón",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Álex Valle",
+      "position": "LB",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Yan Couto",
+      "position": "RB",
+      "starter": true,
+      "shirt": "27"
+     },
+     {
+      "name": "Nico Paz",
+      "position": "AM",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Samuele Ricci",
+      "position": "LM",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "Máximo Perrone",
+      "position": "RM",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Tasos Douvikas",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Maxence Caqueret",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Lucas Da Cunha",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Edoardo Goldaniga",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Ivan Smolcic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "28"
+     },
+     {
+      "name": "Martin Baturina",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "20"
+     },
+     {
+      "name": "Mauro Vigorito",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Kaiki",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Alberto Dossena",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Assane Diao",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     },
+     {
+      "name": "Matteo Papaccioli",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "54"
+     },
+     {
+      "name": "Mattia Liberali",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "30"
+     },
+     {
+      "name": "Willy Kambwala",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "53"
+     },
+     {
+      "name": "Robert Sánchez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "97"
+     },
+     {
+      "name": "Marc-Oliver Kempf",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
+     },
+     {
+      "name": "Jayden Addai",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "42"
+     },
+     {
+      "name": "Adrian Lahdo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261205&limit=200"
@@ -545,7 +1168,131 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Finn Dahmen",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Juma Bah",
+      "position": "D",
+      "starter": true,
+      "shirt": "35"
+     },
+     {
+      "name": "Yannik Keitel",
+      "position": "D",
+      "starter": true,
+      "shirt": "14"
+     },
+     {
+      "name": "Calvin Brackelmann",
+      "position": "D",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Marius Wolf",
+      "position": "M",
+      "starter": true,
+      "shirt": "27"
+     },
+     {
+      "name": "Fabian Rieder",
+      "position": "M",
+      "starter": true,
+      "shirt": "32"
+     },
+     {
+      "name": "Hennes Behrens",
+      "position": "M",
+      "starter": true,
+      "shirt": "16"
+     },
+     {
+      "name": "Anton Kade",
+      "position": "M",
+      "starter": true,
+      "shirt": "30"
+     },
+     {
+      "name": "Alexis Claude-Maurice",
+      "position": "M",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Robin Fellhauer",
+      "position": "M",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Rodrigo Ribeiro",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Seol Young-Woo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Tim Schnitzer",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "37"
+     },
+     {
+      "name": "Nediljko Labrovic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Han-Noah Massengo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "4"
+     },
+     {
+      "name": "Mert Kömür",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Loris Husic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "38"
+     },
+     {
+      "name": "Michael Gregoritsch",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     },
+     {
+      "name": "Arijon Ibrahimovic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Uchenna Ogundu",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "39"
+     }
+    ],
+    "away": []
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=200"
@@ -594,7 +1341,252 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Ørjan Nyland",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Willi Orbán",
+      "position": "D",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Max Finkgrafe",
+      "position": "D",
+      "starter": true,
+      "shirt": "35"
+     },
+     {
+      "name": "Maxime Estève",
+      "position": "D",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Benjamin Henrichs",
+      "position": "D",
+      "starter": true,
+      "shirt": "39"
+     },
+     {
+      "name": "Nicolas Seiwald",
+      "position": "M",
+      "starter": true,
+      "shirt": "13"
+     },
+     {
+      "name": "Christopher Nkunku",
+      "position": "M",
+      "starter": true,
+      "shirt": "28"
+     },
+     {
+      "name": "Andrija Maksimovic",
+      "position": "M",
+      "starter": true,
+      "shirt": "30"
+     },
+     {
+      "name": "Tidiam Gomis",
+      "position": "M",
+      "starter": true,
+      "shirt": "27"
+     },
+     {
+      "name": "Rocco Reitz",
+      "position": "M",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Rômulo",
+      "position": "F",
+      "starter": true,
+      "shirt": "40"
+     },
+     {
+      "name": "Brajan Gruda",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Ridle Baku",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Ezechiel Banzuzi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Neil El Aynaoui",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "David Raum",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Antonio Nusa",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Castello Lukeba",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     },
+     {
+      "name": "Christoph Baumgartner",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Maarten Vandevoordt",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "26"
+     }
+    ],
+    "away": [
+     {
+      "name": "Robin Zentner",
+      "position": "G",
+      "starter": true,
+      "shirt": "27"
+     },
+     {
+      "name": "Stefan Posch",
+      "position": "D",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Danny da Costa",
+      "position": "D",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "Fabio Gruber",
+      "position": "D",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Nadiem Amiri",
+      "position": "M",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Silvan Widmer",
+      "position": "M",
+      "starter": true,
+      "shirt": "30"
+     },
+     {
+      "name": "Kaishu Sano",
+      "position": "M",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Ransford-Yeboah Königsdörffer",
+      "position": "M",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Eric Martel",
+      "position": "M",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Anthony Caci",
+      "position": "M",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Phillip Tietz",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Rael-Tshimbela Nakuzola",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "47"
+     },
+     {
+      "name": "Lee Jae-Sung",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Maximilian Kinzig",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "40"
+     },
+     {
+      "name": "Sheraldo Becker",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     },
+     {
+      "name": "Benedict Hollerbach",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Stefan Bell",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Paul Nebel",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "Phillipp Mwene",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
+     },
+     {
+      "name": "Lennard Maloney",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205&limit=200"
@@ -989,6 +1981,12 @@
    "venue": "Stadio Benito Stirpe",
    "broadcasts": [
     {
+     "media": "CBS",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
      "media": "Paramount+",
      "type": "STREAMING",
      "region": "us",
@@ -1093,14 +2091,14 @@
    "venue": "The City Ground",
    "broadcasts": [
     {
-     "media": "Universo",
-     "type": "STREAMING",
+     "media": "NBC",
+     "type": "TV",
      "region": "us",
      "lang": "en"
     },
     {
-     "media": "NBC",
-     "type": "TV",
+     "media": "Universo",
+     "type": "STREAMING",
      "region": "us",
      "lang": "en"
     }
@@ -3623,6 +4621,961 @@
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211&limit=200"
+   }
+  },
+  {
+   "id": "espn-401882771",
+   "league": {
+    "slug": "esp.1",
+    "name": "La Liga",
+    "nameAr": "الدوري الإسباني"
+   },
+   "kickoffUtc": "2026-12-12T13:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Levante",
+    "nameAr": "ليفانتي",
+    "abbr": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Alavés",
+    "nameAr": null,
+    "abbr": "ALA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Estadi Ciutat de València",
+   "broadcasts": [
+    {
+     "media": "ESPN Deportes",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "ESPN+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401874820",
+   "league": {
+    "slug": "ita.1",
+    "name": "Serie A",
+    "nameAr": "الدوري الإيطالي"
+   },
+   "kickoffUtc": "2026-12-12T14:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Cagliari",
+    "nameAr": null,
+    "abbr": "CAG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Venezia",
+    "nameAr": null,
+    "abbr": "VEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Unipol Domus",
+   "broadcasts": [
+    {
+     "media": "Paramount+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884709",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2026-12-12T14:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Borussia Dortmund",
+    "nameAr": "بوروسيا دورتموند",
+    "abbr": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "FC Augsburg",
+    "nameAr": null,
+    "abbr": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Signal Iduna Park",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884703",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2026-12-12T14:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "FC Cologne",
+    "nameAr": null,
+    "abbr": "KOE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "RB Leipzig",
+    "nameAr": "لايبزيغ",
+    "abbr": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "RheinEnergieStadion",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884701",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2026-12-12T14:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "SC Paderborn 07",
+    "nameAr": null,
+    "abbr": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "SV Elversberg",
+    "nameAr": null,
+    "abbr": "ELV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Home Deluxe Arena",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884708",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2026-12-12T14:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "VfB Stuttgart",
+    "nameAr": "شتوتغارت",
+    "abbr": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "1. FC Union Berlin",
+    "nameAr": null,
+    "abbr": "FCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "MHPArena",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401879206",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-12T15:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Fulham",
+    "nameAr": "فولهام",
+    "abbr": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Brentford",
+    "nameAr": "برينتفورد",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Craven Cottage",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401878744",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-12T15:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Ipswich Town",
+    "nameAr": null,
+    "abbr": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Newcastle United",
+    "nameAr": "نيوكاسل يونايتد",
+    "abbr": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Portman Road",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401878743",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-12T15:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Liverpool",
+    "nameAr": "ليفربول",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Leeds United",
+    "nameAr": "ليدز يونايتد",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Anfield",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401882767",
+   "league": {
+    "slug": "esp.1",
+    "name": "La Liga",
+    "nameAr": "الدوري الإسباني"
+   },
+   "kickoffUtc": "2026-12-12T15:15Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Villarreal",
+    "nameAr": "فياريال",
+    "abbr": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Rayo Vallecano",
+    "nameAr": "رايو فاليكانو",
+    "abbr": "RAY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Estadio de la Cerámica",
+   "broadcasts": [
+    {
+     "media": "ESPN Deportes",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "ESPN+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401876370",
+   "league": {
+    "slug": "fra.1",
+    "name": "Ligue 1",
+    "nameAr": "الدوري الفرنسي"
+   },
+   "kickoffUtc": "2026-12-12T16:15Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Paris Saint-Germain",
+    "nameAr": "باريس سان جيرمان",
+    "abbr": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Paris FC",
+    "nameAr": null,
+    "abbr": "PAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Parc des Princes",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401874982",
+   "league": {
+    "slug": "ita.1",
+    "name": "Serie A",
+    "nameAr": "الدوري الإيطالي"
+   },
+   "kickoffUtc": "2026-12-12T17:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Lecce",
+    "nameAr": null,
+    "abbr": "LEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Sassuolo",
+    "nameAr": null,
+    "abbr": "SAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Via Del Mare",
+   "broadcasts": [
+    {
+     "media": "Paramount+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401882770",
+   "league": {
+    "slug": "esp.1",
+    "name": "La Liga",
+    "nameAr": "الدوري الإسباني"
+   },
+   "kickoffUtc": "2026-12-12T17:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Málaga",
+    "nameAr": null,
+    "abbr": "MCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Barcelona",
+    "nameAr": "برشلونة",
+    "abbr": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "score": "0",
+    "winner": false,
+    "favorite": true
+   },
+   "venue": "La Rosaleda",
+   "broadcasts": [
+    {
+     "media": "ESPN Deportes",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "ESPN+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401878742",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-12T17:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Manchester City",
+    "nameAr": "مانشستر سيتي",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Chelsea",
+    "nameAr": "تشيلسي",
+    "abbr": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Etihad Stadium",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884705",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2026-12-12T17:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Borussia Mönchengladbach",
+    "nameAr": null,
+    "abbr": "BMG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Eintracht Frankfurt",
+    "nameAr": "آينتراخت فرانكفورت",
+    "abbr": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "BORUSSIA-PARK",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401874821",
+   "league": {
+    "slug": "ita.1",
+    "name": "Serie A",
+    "nameAr": "الدوري الإيطالي"
+   },
+   "kickoffUtc": "2026-12-12T19:45Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Como",
+    "nameAr": null,
+    "abbr": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Bologna",
+    "nameAr": null,
+    "abbr": "BOL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Giuseppe Sinigaglia",
+   "broadcasts": [
+    {
+     "media": "Paramount+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401876376",
+   "league": {
+    "slug": "fra.1",
+    "name": "Ligue 1",
+    "nameAr": "الدوري الفرنسي"
+   },
+   "kickoffUtc": "2026-12-12T19:45Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Angers",
+    "nameAr": null,
+    "abbr": "ANG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Strasbourg",
+    "nameAr": null,
+    "abbr": "STR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Stade Raymond Kopa",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401876374",
+   "league": {
+    "slug": "fra.1",
+    "name": "Ligue 1",
+    "nameAr": "الدوري الفرنسي"
+   },
+   "kickoffUtc": "2026-12-12T19:45Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Brest",
+    "nameAr": null,
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Troyes",
+    "nameAr": null,
+    "abbr": "TRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Stade Francis-Le Blé",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401876373",
+   "league": {
+    "slug": "fra.1",
+    "name": "Ligue 1",
+    "nameAr": "الدوري الفرنسي"
+   },
+   "kickoffUtc": "2026-12-12T19:45Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Le Havre AC",
+    "nameAr": null,
+    "abbr": "HAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Le Mans",
+    "nameAr": null,
+    "abbr": "MNS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Stade Océane",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401876371",
+   "league": {
+    "slug": "fra.1",
+    "name": "Ligue 1",
+    "nameAr": "الدوري الفرنسي"
+   },
+   "kickoffUtc": "2026-12-12T19:45Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Nice",
+    "nameAr": null,
+    "abbr": "NICE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Lens",
+    "nameAr": null,
+    "abbr": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Allianz Riviera",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261212&limit=200"
+   }
+  },
+  {
+   "id": "espn-401882775",
+   "league": {
+    "slug": "esp.1",
+    "name": "La Liga",
+    "nameAr": "الدوري الإسباني"
+   },
+   "kickoffUtc": "2026-12-12T20:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Real Betis",
+    "nameAr": "ريال بيتيس",
+    "abbr": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Racing Santander",
+    "nameAr": null,
+    "abbr": "RAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Estadio La Cartuja",
+   "broadcasts": [
+    {
+     "media": "ESPN Deportes",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "ESPN+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212&limit=200"
    }
   }
  ]
