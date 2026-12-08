@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-07T15:56:26Z",
+ "generatedAtUtc": "2026-12-08T15:46:43Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 71
+  "matches": 68
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -49,202 +49,6 @@
  ],
  "errors": [],
  "matches": [
-  {
-   "id": "espn-401875011",
-   "league": {
-    "slug": "ita.1",
-    "name": "Serie A",
-    "nameAr": "الدوري الإيطالي"
-   },
-   "kickoffUtc": "2026-12-07T17:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Venezia",
-    "nameAr": null,
-    "abbr": "VEN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Sassuolo",
-    "nameAr": null,
-    "abbr": "SAS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Stadio Pier Luigi Penzo",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207&limit=200"
-   }
-  },
-  {
-   "id": "espn-401875107",
-   "league": {
-    "slug": "ita.1",
-    "name": "Serie A",
-    "nameAr": "الدوري الإيطالي"
-   },
-   "kickoffUtc": "2026-12-07T19:45Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Fiorentina",
-    "nameAr": "فيورنتينا",
-    "abbr": "FIO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Cagliari",
-    "nameAr": null,
-    "abbr": "CAG",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Stadio Artemio Franchi",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207&limit=200"
-   }
-  },
-  {
-   "id": "espn-401882778",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-07T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Sevilla",
-    "nameAr": "إشبيلية",
-    "abbr": "SEV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Málaga",
-    "nameAr": null,
-    "abbr": "MCF",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Ramón Sánchez Pizjuán Stadium",
-   "broadcasts": [
-    {
-     "media": "ESPN Deportes",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207&limit=200"
-   }
-  },
-  {
-   "id": "tsdb-2561160",
-   "league": {
-    "slug": "egy.1",
-    "name": "Egyptian Premier League",
-    "nameAr": "الدوري المصري الممتاز"
-   },
-   "kickoffUtc": "2026-12-08T15:00:00Z",
-   "status": {
-    "state": "pre",
-    "detail": null,
-    "completed": false
-   },
-   "home": {
-    "name": "Tala'ea El Gaish",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "away": {
-    "name": "Wadi Degla",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "venue": "Gehaz El Reyada Stadium",
-   "broadcasts": [],
-   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "TheSportsDB (free)",
-    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
-   },
-   "partialData": true
-  },
   {
    "id": "espn-401915290",
    "league": {
@@ -342,6 +146,49 @@
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
    }
+  },
+  {
+   "id": "tsdb-2561162",
+   "league": {
+    "slug": "egy.1",
+    "name": "Egyptian Premier League",
+    "nameAr": "الدوري المصري الممتاز"
+   },
+   "kickoffUtc": "2026-12-08T18:00:00Z",
+   "status": {
+    "state": "pre",
+    "detail": null,
+    "completed": false
+   },
+   "home": {
+    "name": "Al Ittihad Alexandria",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "away": {
+    "name": "ENPPI",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "venue": "Alexandria Stadium",
+   "broadcasts": [],
+   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "TheSportsDB (free)",
+    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
+   },
+   "partialData": true
   },
   {
    "id": "espn-401915289",
@@ -833,7 +680,288 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Emil Audero",
+      "position": "G",
+      "starter": true,
+      "shirt": "25"
+     },
+     {
+      "name": "Mujaid Sadick",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "15"
+     },
+     {
+      "name": "Florian Lejeune",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Adrià Pedrosa",
+      "position": "LB",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Iván Balliu",
+      "position": "RB",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Pathé Ciss",
+      "position": "CM",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Unai López",
+      "position": "LM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Pedro Díaz",
+      "position": "RM",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Sergio Camello",
+      "position": "F",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Álvaro García",
+      "position": "LF",
+      "starter": true,
+      "shirt": "18"
+     },
+     {
+      "name": "Jorge de Frutos",
+      "position": "RF",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Luiz Felipe",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Fran Pérez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Alexandre Alemão",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Iván Alonso Martín",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "34"
+     },
+     {
+      "name": "Marash Kumbulla",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     },
+     {
+      "name": "Gnangoro Bouare Samake",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "36"
+     },
+     {
+      "name": "Isi Palazón",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Jozhua Vertrouwd",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "33"
+     },
+     {
+      "name": "Daniel Cárdenas",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "1"
+     },
+     {
+      "name": "Randy Nteka",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     },
+     {
+      "name": "Giorgi Tsitaishvili",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Óscar Valentín",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     }
+    ],
+    "away": [
+     {
+      "name": "Unai Simón",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Aitor Paredes",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Yeray",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Yuri Berchiche",
+      "position": "LB",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Jesús Areso",
+      "position": "RB",
+      "starter": true,
+      "shirt": "12"
+     },
+     {
+      "name": "Peio Canales",
+      "position": "AM",
+      "starter": true,
+      "shirt": "28"
+     },
+     {
+      "name": "Iñigo Ruiz de Galarreta",
+      "position": "LM",
+      "starter": true,
+      "shirt": "16"
+     },
+     {
+      "name": "Beñat Gerenabarrena",
+      "position": "RM",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Iñaki Williams",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Álex Berenguer",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Robert Navarro",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Álex Padilla",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Nico Serrano",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Beñat Prados",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Alejandro Rego",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "20"
+     },
+     {
+      "name": "Dani Vivian",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     },
+     {
+      "name": "Gorka Guruzeta",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     },
+     {
+      "name": "Hugo Rincón",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     },
+     {
+      "name": "Álvaro Djaló",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "25"
+     },
+     {
+      "name": "Christian Imga",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "33"
+     },
+     {
+      "name": "Maroan Sannadi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Mikel Jauregizar",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Johaneko Louis Jean",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "31"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261209&limit=200"
