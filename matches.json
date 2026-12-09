@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-08T15:46:43Z",
+ "generatedAtUtc": "2026-12-09T18:12:44Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 68
+  "matches": 59
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -50,490 +50,6 @@
  "errors": [],
  "matches": [
   {
-   "id": "espn-401915290",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T17:45Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Viking FK",
-    "nameAr": null,
-    "abbr": "VFK",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Feyenoord Rotterdam",
-    "nameAr": null,
-    "abbr": "FEY",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Viking Stadion",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915372",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T17:45Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Villarreal",
-    "nameAr": "فياريال",
-    "abbr": "VIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Sabah FK",
-    "nameAr": null,
-    "abbr": "SAB",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Estadio de la Cerámica",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "tsdb-2561162",
-   "league": {
-    "slug": "egy.1",
-    "name": "Egyptian Premier League",
-    "nameAr": "الدوري المصري الممتاز"
-   },
-   "kickoffUtc": "2026-12-08T18:00:00Z",
-   "status": {
-    "state": "pre",
-    "detail": null,
-    "completed": false
-   },
-   "home": {
-    "name": "Al Ittihad Alexandria",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "away": {
-    "name": "ENPPI",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "venue": "Alexandria Stadium",
-   "broadcasts": [],
-   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "TheSportsDB (free)",
-    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
-   },
-   "partialData": true
-  },
-  {
-   "id": "espn-401915289",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "AEK Athens",
-    "nameAr": null,
-    "abbr": "AEK",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Galatasaray",
-    "nameAr": "غلطة سراي",
-    "abbr": "GAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "OPAP Arena",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915288",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "AS Roma",
-    "nameAr": null,
-    "abbr": "ROMA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Sporting CP",
-    "nameAr": "سبورتنغ",
-    "abbr": "SCP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Olimpico",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915286",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Aston Villa",
-    "nameAr": "أستون فيلا",
-    "abbr": "AVL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Paris Saint-Germain",
-    "nameAr": "باريس سان جيرمان",
-    "abbr": "PSG",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Villa Park",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915285",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Barcelona",
-    "nameAr": "برشلونة",
-    "abbr": "BAR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "score": "0",
-    "winner": false,
-    "favorite": true
-   },
-   "away": {
-    "name": "Manchester City",
-    "nameAr": "مانشستر سيتي",
-    "abbr": "MNC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Spotify Camp Nou",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915284",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Bayern Munich",
-    "nameAr": "بايرن ميونخ",
-    "abbr": "MUN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Slavia Prague",
-    "nameAr": "سلافيا براغ",
-    "abbr": "SLP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Allianz Arena",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915371",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Manchester United",
-    "nameAr": "مانشستر يونايتد",
-    "abbr": "MAN",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "RB Leipzig",
-    "nameAr": "لايبزيغ",
-    "abbr": "RBL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Old Trafford",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
-   "id": "espn-401915287",
-   "league": {
-    "slug": "uefa.champions",
-    "name": "UEFA Champions League",
-    "nameAr": "دوري أبطال أوروبا"
-   },
-   "kickoffUtc": "2026-12-08T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Napoli",
-    "nameAr": "نابولي",
-    "abbr": "NAP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Club Brugge",
-    "nameAr": "كلوب بروج",
-    "abbr": "BRU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Stadio Diego Armando Maradona",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261208&limit=200"
-   }
-  },
-  {
    "id": "espn-401915283",
    "league": {
     "slug": "uefa.champions",
@@ -542,8 +58,8 @@
    },
    "kickoffUtc": "2026-12-09T17:45Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "27'",
     "completed": false
    },
    "home": {
@@ -576,7 +92,276 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Álvaro Valles",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Natan",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Diego Llorente",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Fran García",
+      "position": "LB",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Aitor Ruibal",
+      "position": "RB",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Isco",
+      "position": "AM",
+      "starter": true,
+      "shirt": "22"
+     },
+     {
+      "name": "Dani Ceballos",
+      "position": "LM",
+      "starter": true,
+      "shirt": "25"
+     },
+     {
+      "name": "Facundo Bernal",
+      "position": "RM",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Troy Parrott",
+      "position": "F",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Abde Ezzalzouli",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Antony",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Marc Roca",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Ángel Ortiz",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "12"
+     },
+     {
+      "name": "Pablo Fornals",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "José Morante",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Nelson Deossa",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Rodrigo Riquelme",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Álvaro Fidalgo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     },
+     {
+      "name": "Cucho Hernández",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Marc Bartra",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Valentín Gómez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Diego Conde",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Junior Firpo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     }
+    ],
+    "away": [
+     {
+      "name": "Jean Butez",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Marc-Oliver Kempf",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Jacobo Ramón",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Álex Valle",
+      "position": "LB",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Trevoh Chalobah",
+      "position": "RB",
+      "starter": true,
+      "shirt": "99"
+     },
+     {
+      "name": "Nico Paz",
+      "position": "AM",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Lucas Da Cunha",
+      "position": "LM",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Máximo Perrone",
+      "position": "RM",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Assane Diao",
+      "position": "F",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Maxence Caqueret",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Yan Couto",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "27"
+     },
+     {
+      "name": "Lorenzo Luigi Ginelli",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "12"
+     },
+     {
+      "name": "Mattia Liberali",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "30"
+     },
+     {
+      "name": "Ivan Smolcic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "28"
+     },
+     {
+      "name": "Samuele Ricci",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Tasos Douvikas",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Matteo Papaccioli",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "54"
+     },
+     {
+      "name": "Kaiki",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Martin Baturina",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "20"
+     },
+     {
+      "name": "Alberto Dossena",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Robert Sánchez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "97"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209&limit=200"
@@ -591,8 +376,8 @@
    },
    "kickoffUtc": "2026-12-09T17:45Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "27'",
     "completed": false
    },
    "home": {
@@ -609,7 +394,7 @@
     "nameAr": null,
     "abbr": "SHK",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-    "score": "0",
+    "score": "1",
     "winner": false,
     "favorite": false
    },
@@ -625,7 +410,288 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Aleksander Popovic",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Svetozar Markovic",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "15"
+     },
+     {
+      "name": "Kenan Bajric",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "12"
+     },
+     {
+      "name": "Sandro Cruz",
+      "position": "LB",
+      "starter": true,
+      "shirt": "57"
+     },
+     {
+      "name": "Daiki Matsuoka",
+      "position": "RB",
+      "starter": true,
+      "shirt": "88"
+     },
+     {
+      "name": "Rahim Ibrahim",
+      "position": "AM",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Artur Gajdos",
+      "position": "LM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Peter Pokorny",
+      "position": "RM",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Adam Griger",
+      "position": "F",
+      "starter": true,
+      "shirt": "30"
+     },
+     {
+      "name": "Nino Marcelli",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Suleiman Camara",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "Dominik Takac",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "71"
+     },
+     {
+      "name": "Matus Macik",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "44"
+     },
+     {
+      "name": "Kevin Wimmer",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Róbert Tománek",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "26"
+     },
+     {
+      "name": "Alexej Maros",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "29"
+     },
+     {
+      "name": "Cristian Martínez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "70"
+     },
+     {
+      "name": "Roman Cerepkai",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "César Blackman",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "28"
+     },
+     {
+      "name": "Sahmkou Camara",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "49"
+     },
+     {
+      "name": "Leo Hofstädter",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Samuel Kozlovsky",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
+     },
+     {
+      "name": "Tigran Barseghyan",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     }
+    ],
+    "away": [
+     {
+      "name": "Dmytro Riznyk",
+      "position": "G",
+      "starter": true,
+      "shirt": "31"
+     },
+     {
+      "name": "Mykola Matviyenko",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "22"
+     },
+     {
+      "name": "Alaa Ghram",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "18"
+     },
+     {
+      "name": "Yehor Nazaryna",
+      "position": "DM",
+      "starter": true,
+      "shirt": "29"
+     },
+     {
+      "name": "Pedrinho",
+      "position": "LB",
+      "starter": true,
+      "shirt": "13"
+     },
+     {
+      "name": "Vinícius Tobias",
+      "position": "RB",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Marlon Gomes",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Oleh Ocheretko",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "27"
+     },
+     {
+      "name": "Gleiker Mendoza",
+      "position": "LM",
+      "starter": true,
+      "shirt": "77"
+     },
+     {
+      "name": "Alisson Santana",
+      "position": "RM",
+      "starter": true,
+      "shirt": "30"
+     },
+     {
+      "name": "Luca Meirelles",
+      "position": "F",
+      "starter": true,
+      "shirt": "49"
+     },
+     {
+      "name": "Kiril Fesiun",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     },
+     {
+      "name": "Lucas Ferreira",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "37"
+     },
+     {
+      "name": "Lassina Traoré",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
+     },
+     {
+      "name": "Oleksandr Karavaev",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "20"
+     },
+     {
+      "name": "Newertton",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "11"
+     },
+     {
+      "name": "Dmytro Kryskiv",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "Valeriy Bondar",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Marlon",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "4"
+     },
+     {
+      "name": "Prosper Obah",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "68"
+     },
+     {
+      "name": "Gabriel Teixeira",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "25"
+     },
+     {
+      "name": "Isaque",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Irakli Azarovi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209&limit=200"
@@ -640,8 +706,8 @@
    },
    "kickoffUtc": "2026-12-09T19:00Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "post",
+    "detail": "ABN",
     "completed": false
    },
    "home": {
@@ -819,6 +885,18 @@
       "position": "SUB",
       "starter": false,
       "shirt": "23"
+     },
+     {
+      "name": "Pelayo Fernández",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Andrei Ratiu",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "2"
      }
     ],
     "away": [
@@ -959,6 +1037,36 @@
       "position": "SUB",
       "starter": false,
       "shirt": "31"
+     },
+     {
+      "name": "Oihan Sancet",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "8"
+     },
+     {
+      "name": "Beñat Larrea Martín",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "36"
+     },
+     {
+      "name": "Jesús Vizcay Hurtado",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "34"
+     },
+     {
+      "name": "Aymeric Laporte",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Nico Williams",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
      }
     ]
    },
@@ -1148,6 +1256,12 @@
    "venue": "Stade Bollaert-Delelis",
    "broadcasts": [
     {
+     "media": "CBSSN",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
      "media": "Paramount+",
      "type": "STREAMING",
      "region": "us",
@@ -1311,6 +1425,49 @@
    }
   },
   {
+   "id": "tsdb-2561164",
+   "league": {
+    "slug": "egy.1",
+    "name": "Egyptian Premier League",
+    "nameAr": "الدوري المصري الممتاز"
+   },
+   "kickoffUtc": "2026-12-10T15:00:00Z",
+   "status": {
+    "state": "pre",
+    "detail": null,
+    "completed": false
+   },
+   "home": {
+    "name": "Petrojet",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "away": {
+    "name": "Pyramids",
+    "nameAr": "بيراميدز",
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "venue": "Suez Stadium",
+   "broadcasts": [],
+   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "TheSportsDB (free)",
+    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
+   },
+   "partialData": true
+  },
+  {
    "id": "espn-401884704",
    "league": {
     "slug": "ger.1",
@@ -1342,7 +1499,14 @@
     "favorite": false
    },
    "venue": "Volksparkstadion",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "USA Net",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1433,7 +1597,14 @@
     "favorite": false
    },
    "venue": "Stade de l'Abbé-Deschamps",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1634,7 +1805,14 @@
     "favorite": false
    },
    "venue": "Signal Iduna Park",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1676,7 +1854,14 @@
     "favorite": false
    },
    "venue": "RheinEnergieStadion",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1718,7 +1903,14 @@
     "favorite": false
    },
    "venue": "Home Deluxe Arena",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1760,7 +1952,14 @@
     "favorite": false
    },
    "venue": "MHPArena",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1983,7 +2182,14 @@
     "favorite": false
    },
    "venue": "Parc des Princes",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2171,7 +2377,14 @@
     "favorite": false
    },
    "venue": "BORUSSIA-PARK",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2262,7 +2475,14 @@
     "favorite": false
    },
    "venue": "Stade Raymond Kopa",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2304,7 +2524,14 @@
     "favorite": false
    },
    "venue": "Stade Francis-Le Blé",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2346,7 +2573,14 @@
     "favorite": false
    },
    "venue": "Stade Océane",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2388,7 +2622,14 @@
     "favorite": false
    },
    "venue": "Allianz Riviera",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2717,8 +2958,8 @@
    "venue": "San Siro",
    "broadcasts": [
     {
-     "media": "Paramount+",
-     "type": "STREAMING",
+     "media": "CBSSN",
+     "type": "TV",
      "region": "us",
      "lang": "en"
     }
@@ -2764,7 +3005,14 @@
     "favorite": false
    },
    "venue": "Stade du Moustoir - Yves Allainmat",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2806,7 +3054,14 @@
     "favorite": false
    },
    "venue": "MEWA ARENA",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2903,7 +3158,14 @@
     "favorite": false
    },
    "venue": "Roazhon Park",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2987,7 +3249,14 @@
     "favorite": false
    },
    "venue": "PreZero Arena",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -3133,7 +3402,14 @@
     "favorite": false
    },
    "venue": "Weserstadion",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -3266,7 +3542,14 @@
     "favorite": false
    },
    "venue": "Groupama Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "beIn Sports",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
