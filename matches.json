@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-10T19:58:48Z",
+ "generatedAtUtc": "2026-12-11T21:12:34Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 49
+  "matches": 52
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -58,8 +58,8 @@
    },
    "kickoffUtc": "2026-12-11T19:30Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "82'",
     "completed": false
    },
    "home": {
@@ -76,7 +76,7 @@
     "nameAr": null,
     "abbr": "S04",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-    "score": "0",
+    "score": "3",
     "winner": false,
     "favorite": false
    },
@@ -92,7 +92,252 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Jannes Von Diczelski",
+      "position": null,
+      "starter": false,
+      "shirt": "47"
+     },
+     {
+      "name": "Albert Sambi Lokonga",
+      "position": null,
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Louis Lemke",
+      "position": null,
+      "starter": false,
+      "shirt": "37"
+     },
+     {
+      "name": "Shafiq Nandja",
+      "position": null,
+      "starter": false,
+      "shirt": "43"
+     },
+     {
+      "name": "Sander Tangvik",
+      "position": null,
+      "starter": false,
+      "shirt": "12"
+     },
+     {
+      "name": "Bakery Jatta",
+      "position": null,
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Jordan Torunarigha",
+      "position": null,
+      "starter": false,
+      "shirt": "23"
+     },
+     {
+      "name": "Terem Moffi",
+      "position": null,
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Patson Daka",
+      "position": null,
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Daniel Heuer Fernandes",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Mario Vuskovic",
+      "position": "CD",
+      "starter": true,
+      "shirt": "44"
+     },
+     {
+      "name": "Sebastiaan Bornauw",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "33"
+     },
+     {
+      "name": "Nicolás Capaldo",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Martin Adeline",
+      "position": "SW",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Albert Grønbaek",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Alexander Røssing-Lelesiit",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "38"
+     },
+     {
+      "name": "David Møller Wolfe",
+      "position": "LM",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Zakaria El Ouahdi",
+      "position": "RM",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Otto Stange",
+      "position": "CF-L",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Fabio Vieira",
+      "position": "CF-R",
+      "starter": true,
+      "shirt": "20"
+     }
+    ],
+    "away": [
+     {
+      "name": "Loris Karius",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Nikola Katic",
+      "position": "CD",
+      "starter": true,
+      "shirt": "25"
+     },
+     {
+      "name": "Hasan Kurucay",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Mert Can Ayhan",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "43"
+     },
+     {
+      "name": "Dejan Ljubicic",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "21"
+     },
+     {
+      "name": "Soufian El-Faouzi",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Robin Gosens",
+      "position": "LM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Vitalie Becker",
+      "position": "RM",
+      "starter": true,
+      "shirt": "33"
+     },
+     {
+      "name": "Moussa Sylla",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Hwang Hee-Chan",
+      "position": "CF-L",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Kenan Karaman",
+      "position": "CF-R",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Kevin Müller",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Mika Khadr",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "45"
+     },
+     {
+      "name": "Adrian Gantenbein",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Janik Bachmann",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Edin Dzeko",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Timo Becker",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Junior Adamu",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "20"
+     },
+     {
+      "name": "Finn Porath",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Adil Aouchiche",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "24"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261211&limit=200"
@@ -107,8 +352,8 @@
    },
    "kickoffUtc": "2026-12-11T19:45Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "68'",
     "completed": false
    },
    "home": {
@@ -116,7 +361,7 @@
     "nameAr": null,
     "abbr": "UDI",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-    "score": "0",
+    "score": "1",
     "winner": false,
     "favorite": false
    },
@@ -125,7 +370,7 @@
     "nameAr": null,
     "abbr": "FRO",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-    "score": "0",
+    "score": "2",
     "winner": false,
     "favorite": false
    },
@@ -141,7 +386,306 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Maduka Okoye",
+      "position": "G",
+      "starter": true,
+      "shirt": "40"
+     },
+     {
+      "name": "David Alaba",
+      "position": "CD",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "James Abankwah",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "14"
+     },
+     {
+      "name": "Oumar Solet",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "28"
+     },
+     {
+      "name": "Jurgen Ekkelenkamp",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "32"
+     },
+     {
+      "name": "Sandi Lovric",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Jesper Karlström",
+      "position": "AM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Hassane Kamara",
+      "position": "LM",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Mërgim Vojvoda",
+      "position": "RM",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Bayo Youssouf",
+      "position": "CF-L",
+      "starter": true,
+      "shirt": "15"
+     },
+     {
+      "name": "Nicolò Zaniolo",
+      "position": "CF-R",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Bartosz Mrozek",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "41"
+     },
+     {
+      "name": "Giulio Vinciati",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "45"
+     },
+     {
+      "name": "Lazar Jovanovic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "91"
+     },
+     {
+      "name": "Giorgi Chakvetadze",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "30"
+     },
+     {
+      "name": "Juan David Arizala",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "20"
+     },
+     {
+      "name": "Daniele Padelli",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "93"
+     },
+     {
+      "name": "Enzo Ebosse",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "77"
+     },
+     {
+      "name": "Christian Kabasele",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Matteo Palma",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Unai Gómez",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "46"
+     },
+     {
+      "name": "Oier Zarraga",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Lennon Miller",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "38"
+     }
+    ],
+    "away": [
+     {
+      "name": "Lorenzo Palmisani",
+      "position": "G",
+      "starter": true,
+      "shirt": "22"
+     },
+     {
+      "name": "Giorgio Cittadini",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Ilario Monterisi",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "30"
+     },
+     {
+      "name": "Gabriele Bracaglia",
+      "position": "LB",
+      "starter": true,
+      "shirt": "79"
+     },
+     {
+      "name": "Anthony Oyono",
+      "position": "RB",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Romano Schmid",
+      "position": "AM",
+      "starter": true,
+      "shirt": "10"
+     },
+     {
+      "name": "Giacomo Calo",
+      "position": "LM",
+      "starter": true,
+      "shirt": "14"
+     },
+     {
+      "name": "Patrizio Masini",
+      "position": "RM",
+      "starter": true,
+      "shirt": "73"
+     },
+     {
+      "name": "Tomas Bobcek",
+      "position": "F",
+      "starter": true,
+      "shirt": "89"
+     },
+     {
+      "name": "Alessio Zerbin",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Farès Ghedjemis",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "7"
+     },
+     {
+      "name": "Enzo Tchato",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "90"
+     },
+     {
+      "name": "Anouar El Azzouzi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "34"
+     },
+     {
+      "name": "Sebastiano Desplanches",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "91"
+     },
+     {
+      "name": "Seydou Fini",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "40"
+     },
+     {
+      "name": "Kevin Akpoguma",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "25"
+     },
+     {
+      "name": "Matteo Cichella",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     },
+     {
+      "name": "Gabriele Calvani",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     },
+     {
+      "name": "Antonio Raimondo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Wisdom Amey",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Matteo Pisseri",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "12"
+     },
+     {
+      "name": "Aleksa Terzic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "71"
+     },
+     {
+      "name": "Omar Fayed",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "74"
+     },
+     {
+      "name": "Luis Hasa",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "70"
+     },
+     {
+      "name": "Florian Grillitsch",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "27"
+     },
+     {
+      "name": "Giorgi Kvernadze",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261211&limit=200"
@@ -156,8 +700,8 @@
    },
    "kickoffUtc": "2026-12-11T19:45Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "72'",
     "completed": false
    },
    "home": {
@@ -174,7 +718,7 @@
     "nameAr": null,
     "abbr": "TOU",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-    "score": "0",
+    "score": "1",
     "winner": false,
     "favorite": false
    },
@@ -190,7 +734,252 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Paul Nardi",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Telli Siwe",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "13"
+     },
+     {
+      "name": "Sinaly Diomande",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Rayan Mandengue",
+      "position": "LB",
+      "starter": true,
+      "shirt": "32"
+     },
+     {
+      "name": "Marvin Senaya",
+      "position": "RB",
+      "starter": true,
+      "shirt": "29"
+     },
+     {
+      "name": "Arthur Piedfort",
+      "position": "AM",
+      "starter": true,
+      "shirt": "46"
+     },
+     {
+      "name": "Pierre Ekwah",
+      "position": "LM",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Naouirou Ahamada",
+      "position": "RM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Cameron Archer",
+      "position": "F",
+      "starter": true,
+      "shirt": "9"
+     },
+     {
+      "name": "Remy Labeau Lascary",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Mamoudou Cissokho",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "44"
+     },
+     {
+      "name": "Youssef Khoudda",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "47"
+     },
+     {
+      "name": "Aristide Zossou",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "77"
+     },
+     {
+      "name": "Fredrik Oppegard",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Danny Namaso",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Christ Makosso",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     },
+     {
+      "name": "Lamfia Dioubaté",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "34"
+     },
+     {
+      "name": "Wei Xiangxin",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "49"
+     },
+     {
+      "name": "Clément Akpa",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "92"
+     },
+     {
+      "name": "Mamadou Diop",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "23"
+     }
+    ],
+    "away": [
+     {
+      "name": "Guillaume Restes",
+      "position": "G",
+      "starter": true,
+      "shirt": "16"
+     },
+     {
+      "name": "Mark McKenzie",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Seny Koumbassa",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Christ Tapé",
+      "position": "LB",
+      "starter": true,
+      "shirt": "12"
+     },
+     {
+      "name": "Ismail Diallo",
+      "position": "RB",
+      "starter": true,
+      "shirt": "94"
+     },
+     {
+      "name": "Niko Sigur",
+      "position": "CM",
+      "starter": true,
+      "shirt": "14"
+     },
+     {
+      "name": "Cristian Cásseres Jr.",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Thomas Jørgensen",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Casper Tengstedt",
+      "position": "F",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Sion Oppong",
+      "position": "CF-L",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Aron Donnum",
+      "position": "CF-R",
+      "starter": true,
+      "shirt": "15"
+     },
+     {
+      "name": "Jacen Russell-Rowe",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Abu Francis",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Mathys Niflore",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "60"
+     },
+     {
+      "name": "Alexis Vossah",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "6"
+     },
+     {
+      "name": "Rafik Messali",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "22"
+     },
+     {
+      "name": "Mathis Amougou",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Santiago Hidalgo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Julián Vignolo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "7"
+     },
+     {
+      "name": "Ilyas Azizi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "37"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261211&limit=200"
@@ -205,8 +994,8 @@
    },
    "kickoffUtc": "2026-12-11T20:00Z",
    "status": {
-    "state": "pre",
-    "detail": "Scheduled",
+    "state": "in",
+    "detail": "52'",
     "completed": false
    },
    "home": {
@@ -245,7 +1034,288 @@
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
-   "lineups": null,
+   "lineups": {
+    "home": [
+     {
+      "name": "Matías Dituro",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Pedro Bigas",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Víctor Chust",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "23"
+     },
+     {
+      "name": "Marc Aguado",
+      "position": "DM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Roy Revivo",
+      "position": "LB",
+      "starter": true,
+      "shirt": "3"
+     },
+     {
+      "name": "Buba Sangaré",
+      "position": "RB",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Martim Neto",
+      "position": "CM-L",
+      "starter": true,
+      "shirt": "16"
+     },
+     {
+      "name": "Gonzalo Villar",
+      "position": "CM-R",
+      "starter": true,
+      "shirt": "12"
+     },
+     {
+      "name": "Germán Valera",
+      "position": "LM",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "José Antonio Morente",
+      "position": "RM",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Fer Niño",
+      "position": "F",
+      "starter": true,
+      "shirt": "14"
+     },
+     {
+      "name": "Abiel Osorio",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "24"
+     },
+     {
+      "name": "Federico Redondo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "5"
+     },
+     {
+      "name": "Grady Diangana",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "19"
+     },
+     {
+      "name": "Ezequiel Ponce",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Ali Houary",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "29"
+     },
+     {
+      "name": "Kevin Lomónaco",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     },
+     {
+      "name": "Matia Barzic",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "26"
+     },
+     {
+      "name": "Bambo Diaby",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "4"
+     },
+     {
+      "name": "Josan",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "17"
+     },
+     {
+      "name": "Alejandro Iturbe",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Lucas Cepeda",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Javier Morcillo",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "47"
+     }
+    ],
+    "away": [
+     {
+      "name": "Odisseas Vlachodimos",
+      "position": "G",
+      "starter": true,
+      "shirt": "1"
+     },
+     {
+      "name": "Enrique Salas",
+      "position": "CD-L",
+      "starter": true,
+      "shirt": "4"
+     },
+     {
+      "name": "Andrés Castrín",
+      "position": "CD-R",
+      "starter": true,
+      "shirt": "5"
+     },
+     {
+      "name": "Gabriel Suazo",
+      "position": "LB",
+      "starter": true,
+      "shirt": "17"
+     },
+     {
+      "name": "Juan Iglesias",
+      "position": "RB",
+      "starter": true,
+      "shirt": "2"
+     },
+     {
+      "name": "Youssouf Fofana",
+      "position": "AM",
+      "starter": true,
+      "shirt": "24"
+     },
+     {
+      "name": "Lucien Agoumé",
+      "position": "LM",
+      "starter": true,
+      "shirt": "6"
+     },
+     {
+      "name": "Giorgi Kochorashvili",
+      "position": "RM",
+      "starter": true,
+      "shirt": "8"
+     },
+     {
+      "name": "Lucas Stassin",
+      "position": "F",
+      "starter": true,
+      "shirt": "19"
+     },
+     {
+      "name": "Felix Correia",
+      "position": "AM-L",
+      "starter": true,
+      "shirt": "20"
+     },
+     {
+      "name": "Rubén Vargas",
+      "position": "AM-R",
+      "starter": true,
+      "shirt": "11"
+     },
+     {
+      "name": "Julio Díaz",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "3"
+     },
+     {
+      "name": "Fran González",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "13"
+     },
+     {
+      "name": "Peque",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "10"
+     },
+     {
+      "name": "Chidera Ejuke",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "21"
+     },
+     {
+      "name": "Fábio Cardoso",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "15"
+     },
+     {
+      "name": "Arouna Sangante",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "12"
+     },
+     {
+      "name": "Jon Guridi",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "18"
+     },
+     {
+      "name": "Marc Scuri Martí",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "46"
+     },
+     {
+      "name": "Robbie Ure",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "9"
+     },
+     {
+      "name": "Manu Bueno",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "14"
+     },
+     {
+      "name": "Adrián Francisco Pérez Monreal",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "48"
+     },
+     {
+      "name": "Isaac Romero",
+      "position": "SUB",
+      "starter": false,
+      "shirt": "16"
+     }
+    ]
+   },
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211&limit=200"
@@ -2504,6 +3574,153 @@
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261214&limit=200"
+   }
+  },
+  {
+   "id": "espn-401875016",
+   "league": {
+    "slug": "ita.1",
+    "name": "Serie A",
+    "nameAr": "الدوري الإيطالي"
+   },
+   "kickoffUtc": "2026-12-18T17:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Frosinone",
+    "nameAr": null,
+    "abbr": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Lazio",
+    "nameAr": "لاتسيو",
+    "abbr": "LAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Stadio Benito Stirpe",
+   "broadcasts": [
+    {
+     "media": "Paramount+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884700",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2026-12-18T19:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Bayern Munich",
+    "nameAr": "بايرن ميونخ",
+    "abbr": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Werder Bremen",
+    "nameAr": null,
+    "abbr": "SVW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Allianz Arena",
+   "broadcasts": [
+    {
+     "media": "Fandango",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261218&limit=200"
+   }
+  },
+  {
+   "id": "espn-401874996",
+   "league": {
+    "slug": "ita.1",
+    "name": "Serie A",
+    "nameAr": "الدوري الإيطالي"
+   },
+   "kickoffUtc": "2026-12-18T19:45Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Lecce",
+    "nameAr": null,
+    "abbr": "LEC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Internazionale",
+    "nameAr": null,
+    "abbr": "INT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Via Del Mare",
+   "broadcasts": [
+    {
+     "media": "Paramount+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261218&limit=200"
    }
   }
  ]
