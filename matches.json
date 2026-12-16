@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-16T00:37:17Z",
+ "generatedAtUtc": "2026-12-16T15:32:42Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -50,37 +50,37 @@
  "errors": [],
  "matches": [
   {
-   "id": "tsdb-2561177",
+   "id": "tsdb-2561178",
    "league": {
     "slug": "egy.1",
     "name": "Egyptian Premier League",
     "nameAr": "الدوري المصري الممتاز"
    },
-   "kickoffUtc": "2026-12-16T15:00:00Z",
+   "kickoffUtc": "2026-12-16T18:00:00Z",
    "status": {
     "state": "pre",
     "detail": null,
     "completed": false
    },
    "home": {
-    "name": "Al-Mokawloon al-Arab",
+    "name": "Al Masry",
     "nameAr": null,
     "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
     "score": null,
     "winner": null,
     "favorite": false
    },
    "away": {
-    "name": "Modern Sport",
+    "name": "Ghazl El Mahalla",
     "nameAr": null,
     "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
     "score": null,
     "winner": null,
     "favorite": false
    },
-   "venue": "Al-Mokawloon al-Arab Stadium",
+   "venue": "Suez Stadium",
    "broadcasts": [],
    "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
    "commentator": null,
@@ -271,7 +271,20 @@
     "favorite": false
    },
    "venue": "Gtech Community Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "USA Net",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Universo",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -613,7 +626,14 @@
     "favorite": false
    },
    "venue": "Vitality Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Peacock",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -655,7 +675,20 @@
     "favorite": false
    },
    "venue": "Elland Road",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "USA Net",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Universo",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -697,7 +730,14 @@
     "favorite": false
    },
    "venue": "Etihad Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Peacock",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -898,7 +938,20 @@
     "favorite": false
    },
    "venue": "Anfield",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "NBC",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Tele",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1197,7 +1250,20 @@
     "favorite": false
    },
    "venue": "American Express Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "USA Net",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Universo",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1239,7 +1305,14 @@
     "favorite": false
    },
    "venue": "The City Ground",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Peacock",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1281,7 +1354,14 @@
     "favorite": false
    },
    "venue": "Stadium of Light",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Peacock",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1525,7 +1605,20 @@
     "favorite": false
    },
    "venue": "Emirates Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "NBC",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Tele",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1971,7 +2064,20 @@
     "favorite": false
    },
    "venue": "Stamford Bridge",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "USA Net",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Universo",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
