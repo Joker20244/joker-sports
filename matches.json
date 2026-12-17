@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-16T15:32:42Z",
+ "generatedAtUtc": "2026-12-17T11:09:42Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -49,49 +49,6 @@
  ],
  "errors": [],
  "matches": [
-  {
-   "id": "tsdb-2561178",
-   "league": {
-    "slug": "egy.1",
-    "name": "Egyptian Premier League",
-    "nameAr": "الدوري المصري الممتاز"
-   },
-   "kickoffUtc": "2026-12-16T18:00:00Z",
-   "status": {
-    "state": "pre",
-    "detail": null,
-    "completed": false
-   },
-   "home": {
-    "name": "Al Masry",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "away": {
-    "name": "Ghazl El Mahalla",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "venue": "Suez Stadium",
-   "broadcasts": [],
-   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "TheSportsDB (free)",
-    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
-   },
-   "partialData": true
-  },
   {
    "id": "espn-401875016",
    "league": {
@@ -2086,6 +2043,49 @@
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=200"
    }
+  },
+  {
+   "id": "tsdb-2561180",
+   "league": {
+    "slug": "egy.1",
+    "name": "Egyptian Premier League",
+    "nameAr": "الدوري المصري الممتاز"
+   },
+   "kickoffUtc": "2026-12-22T15:00:00Z",
+   "status": {
+    "state": "pre",
+    "detail": null,
+    "completed": false
+   },
+   "home": {
+    "name": "Abou Qir Fertilizers",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "away": {
+    "name": "Wadi Degla",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "venue": "Alexandria Stadium",
+   "broadcasts": [],
+   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "TheSportsDB (free)",
+    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
+   },
+   "partialData": true
   }
  ]
 }
