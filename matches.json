@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-19T10:14:11Z",
+ "generatedAtUtc": "2026-12-20T10:18:28Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 44
+  "matches": 30
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -49,881 +49,6 @@
  ],
  "errors": [],
  "matches": [
-  {
-   "id": "espn-401879203",
-   "league": {
-    "slug": "eng.1",
-    "name": "Premier League",
-    "nameAr": "الدوري الإنجليزي الممتاز"
-   },
-   "kickoffUtc": "2026-12-19T12:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Brentford",
-    "nameAr": "برينتفورد",
-    "abbr": "BRE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Newcastle United",
-    "nameAr": "نيوكاسل يونايتد",
-    "abbr": "NEW",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Gtech Community Stadium",
-   "broadcasts": [
-    {
-     "media": "USA Net",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "Universo",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401882758",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-19T13:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Sevilla",
-    "nameAr": "إشبيلية",
-    "abbr": "SEV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Racing Santander",
-    "nameAr": null,
-    "abbr": "RAC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Ramón Sánchez Pizjuán Stadium",
-   "broadcasts": [
-    {
-     "media": "ESPN Deportes",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401874973",
-   "league": {
-    "slug": "ita.1",
-    "name": "Serie A",
-    "nameAr": "الدوري الإيطالي"
-   },
-   "kickoffUtc": "2026-12-19T14:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Sassuolo",
-    "nameAr": null,
-    "abbr": "SAS",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Parma",
-    "nameAr": null,
-    "abbr": "PAR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Mapei Stadium",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401884698",
-   "league": {
-    "slug": "ger.1",
-    "name": "Bundesliga",
-    "nameAr": "الدوري الألماني"
-   },
-   "kickoffUtc": "2026-12-19T14:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Bayer Leverkusen",
-    "nameAr": "باير ليفركوزن",
-    "abbr": "B04",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Eintracht Frankfurt",
-    "nameAr": "آينتراخت فرانكفورت",
-    "abbr": "SGE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "BayArena",
-   "broadcasts": [
-    {
-     "media": "Fandango",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401884696",
-   "league": {
-    "slug": "ger.1",
-    "name": "Bundesliga",
-    "nameAr": "الدوري الألماني"
-   },
-   "kickoffUtc": "2026-12-19T14:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "FC Augsburg",
-    "nameAr": null,
-    "abbr": "FCA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "SC Paderborn 07",
-    "nameAr": null,
-    "abbr": "SCP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "WWK Arena",
-   "broadcasts": [
-    {
-     "media": "Fandango",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401884695",
-   "league": {
-    "slug": "ger.1",
-    "name": "Bundesliga",
-    "nameAr": "الدوري الألماني"
-   },
-   "kickoffUtc": "2026-12-19T14:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Mainz",
-    "nameAr": null,
-    "abbr": "M05",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "FC Cologne",
-    "nameAr": null,
-    "abbr": "KOE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "MEWA ARENA",
-   "broadcasts": [
-    {
-     "media": "Fandango",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401884692",
-   "league": {
-    "slug": "ger.1",
-    "name": "Bundesliga",
-    "nameAr": "الدوري الألماني"
-   },
-   "kickoffUtc": "2026-12-19T14:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "SV Elversberg",
-    "nameAr": null,
-    "abbr": "ELV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Hamburg SV",
-    "nameAr": null,
-    "abbr": "HSV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "URSAPHARM-Arena an der Kaiserlinde",
-   "broadcasts": [
-    {
-     "media": "Fandango",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401878740",
-   "league": {
-    "slug": "eng.1",
-    "name": "Premier League",
-    "nameAr": "الدوري الإنجليزي الممتاز"
-   },
-   "kickoffUtc": "2026-12-19T15:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "AFC Bournemouth",
-    "nameAr": null,
-    "abbr": "BOU",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Coventry City",
-    "nameAr": null,
-    "abbr": "COV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Vitality Stadium",
-   "broadcasts": [
-    {
-     "media": "Peacock",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401879201",
-   "league": {
-    "slug": "eng.1",
-    "name": "Premier League",
-    "nameAr": "الدوري الإنجليزي الممتاز"
-   },
-   "kickoffUtc": "2026-12-19T15:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Leeds United",
-    "nameAr": "ليدز يونايتد",
-    "abbr": "LEE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Fulham",
-    "nameAr": "فولهام",
-    "abbr": "FUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Elland Road",
-   "broadcasts": [
-    {
-     "media": "USA Net",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "Universo",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401879199",
-   "league": {
-    "slug": "eng.1",
-    "name": "Premier League",
-    "nameAr": "الدوري الإنجليزي الممتاز"
-   },
-   "kickoffUtc": "2026-12-19T15:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Manchester City",
-    "nameAr": "مانشستر سيتي",
-    "abbr": "MNC",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Hull City",
-    "nameAr": null,
-    "abbr": "HUL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Etihad Stadium",
-   "broadcasts": [
-    {
-     "media": "Peacock",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401882757",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-19T15:15Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Valencia",
-    "nameAr": "فالنسيا",
-    "abbr": "VAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Espanyol",
-    "nameAr": "إسبانيول",
-    "abbr": "ESP",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Mestalla Stadium",
-   "broadcasts": [
-    {
-     "media": "ESPN Deportes",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401875044",
-   "league": {
-    "slug": "ita.1",
-    "name": "Serie A",
-    "nameAr": "الدوري الإيطالي"
-   },
-   "kickoffUtc": "2026-12-19T17:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "AC Milan",
-    "nameAr": "ميلان",
-    "abbr": "MIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Como",
-    "nameAr": null,
-    "abbr": "COMO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "San Siro",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401882760",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-19T17:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Osasuna",
-    "nameAr": "أوساسونا",
-    "abbr": "OSA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Villarreal",
-    "nameAr": "فياريال",
-    "abbr": "VIL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "El Sadar",
-   "broadcasts": [
-    {
-     "media": "ESPN Deportes",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401879200",
-   "league": {
-    "slug": "eng.1",
-    "name": "Premier League",
-    "nameAr": "الدوري الإنجليزي الممتاز"
-   },
-   "kickoffUtc": "2026-12-19T17:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Liverpool",
-    "nameAr": "ليفربول",
-    "abbr": "LIV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Tottenham Hotspur",
-    "nameAr": "توتنهام",
-    "abbr": "TOT",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Anfield",
-   "broadcasts": [
-    {
-     "media": "NBC",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "Tele",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401884699",
-   "league": {
-    "slug": "ger.1",
-    "name": "Bundesliga",
-    "nameAr": "الدوري الألماني"
-   },
-   "kickoffUtc": "2026-12-19T17:30Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "RB Leipzig",
-    "nameAr": "لايبزيغ",
-    "abbr": "RBL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Borussia Dortmund",
-    "nameAr": "بوروسيا دورتموند",
-    "abbr": "DOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Red Bull Arena",
-   "broadcasts": [
-    {
-     "media": "USA Net",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401874813",
-   "league": {
-    "slug": "ita.1",
-    "name": "Serie A",
-    "nameAr": "الدوري الإيطالي"
-   },
-   "kickoffUtc": "2026-12-19T19:45Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "AS Roma",
-    "nameAr": null,
-    "abbr": "ROMA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Juventus",
-    "nameAr": "يوفنتوس",
-    "abbr": "JUV",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Olimpico",
-   "broadcasts": [
-    {
-     "media": "Paramount+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
-  {
-   "id": "espn-401882762",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-19T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Barcelona",
-    "nameAr": "برشلونة",
-    "abbr": "BAR",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "score": "0",
-    "winner": false,
-    "favorite": true
-   },
-   "away": {
-    "name": "Real Sociedad",
-    "nameAr": "ريال سوسيداد",
-    "abbr": "RSO",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Spotify Camp Nou",
-   "broadcasts": [
-    {
-     "media": "ESPN Deportes",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261219&limit=200"
-   }
-  },
   {
    "id": "espn-401874836",
    "league": {
@@ -2232,6 +1357,132 @@
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226&limit=200"
+   }
+  },
+  {
+   "id": "espn-401878736",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-27T14:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Coventry City",
+    "nameAr": null,
+    "abbr": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Chelsea",
+    "nameAr": "تشيلسي",
+    "abbr": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Coventry Building Society Arena",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=200"
+   }
+  },
+  {
+   "id": "espn-401879195",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-27T16:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Manchester United",
+    "nameAr": "مانشستر يونايتد",
+    "abbr": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Nottingham Forest",
+    "nameAr": "نوتنغهام فورست",
+    "abbr": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Old Trafford",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=200"
+   }
+  },
+  {
+   "id": "espn-401878735",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-27T19:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Crystal Palace",
+    "nameAr": "كريستال بالاس",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Arsenal",
+    "nameAr": "أرسنال",
+    "abbr": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Selhurst Park",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=200"
    }
   }
  ]
