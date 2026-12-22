@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-21T12:09:34Z",
+ "generatedAtUtc": "2026-12-22T11:55:38Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 13
+  "matches": 14
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -49,110 +49,6 @@
  ],
  "errors": [],
  "matches": [
-  {
-   "id": "espn-401882765",
-   "league": {
-    "slug": "esp.1",
-    "name": "La Liga",
-    "nameAr": "الدوري الإسباني"
-   },
-   "kickoffUtc": "2026-12-21T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Athletic Club",
-    "nameAr": "أتلتيك بلباو",
-    "abbr": "ATH",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Real Betis",
-    "nameAr": "ريال بيتيس",
-    "abbr": "BET",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "San Mamés",
-   "broadcasts": [
-    {
-     "media": "ESPN+",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261221&limit=200"
-   }
-  },
-  {
-   "id": "espn-401879202",
-   "league": {
-    "slug": "eng.1",
-    "name": "Premier League",
-    "nameAr": "الدوري الإنجليزي الممتاز"
-   },
-   "kickoffUtc": "2026-12-21T20:00Z",
-   "status": {
-    "state": "pre",
-    "detail": "Scheduled",
-    "completed": false
-   },
-   "home": {
-    "name": "Chelsea",
-    "nameAr": "تشيلسي",
-    "abbr": "CHE",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "away": {
-    "name": "Aston Villa",
-    "nameAr": "أستون فيلا",
-    "abbr": "AVL",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "score": "0",
-    "winner": false,
-    "favorite": false
-   },
-   "venue": "Stamford Bridge",
-   "broadcasts": [
-    {
-     "media": "USA Net",
-     "type": "TV",
-     "region": "us",
-     "lang": "en"
-    },
-    {
-     "media": "Universo",
-     "type": "STREAMING",
-     "region": "us",
-     "lang": "en"
-    }
-   ],
-   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "ESPN",
-    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261221&limit=200"
-   }
-  },
   {
    "id": "tsdb-2561180",
    "league": {
@@ -614,6 +510,132 @@
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=200"
+   }
+  },
+  {
+   "id": "espn-401879190",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-29T19:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Hull City",
+    "nameAr": null,
+    "abbr": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Leeds United",
+    "nameAr": "ليدز يونايتد",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "The MKM Stadium",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=200"
+   }
+  },
+  {
+   "id": "espn-401879186",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-29T19:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Tottenham Hotspur",
+    "nameAr": "توتنهام",
+    "abbr": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Brighton & Hove Albion",
+    "nameAr": "برايتون",
+    "abbr": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Tottenham Hotspur Stadium",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=200"
+   }
+  },
+  {
+   "id": "espn-401879192",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2026-12-29T20:15Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Everton",
+    "nameAr": "إيفرتون",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Manchester City",
+    "nameAr": "مانشستر سيتي",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Hill Dickinson Stadium",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=200"
    }
   }
  ]
