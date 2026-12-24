@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-23T11:43:40Z",
+ "generatedAtUtc": "2026-12-24T11:49:11Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -50,37 +50,37 @@
  "errors": [],
  "matches": [
   {
-   "id": "tsdb-2561184",
+   "id": "tsdb-2561187",
    "league": {
     "slug": "egy.1",
     "name": "Egyptian Premier League",
     "nameAr": "الدوري المصري الممتاز"
    },
-   "kickoffUtc": "2026-12-23T15:00:00Z",
+   "kickoffUtc": "2026-12-24T15:00:00Z",
    "status": {
     "state": "pre",
     "detail": null,
     "completed": false
    },
    "home": {
-    "name": "Al Masry",
+    "name": "Al Ittihad Alexandria",
     "nameAr": null,
     "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
     "score": null,
     "winner": null,
     "favorite": false
    },
    "away": {
-    "name": "El Gouna",
+    "name": "ZED",
     "nameAr": null,
     "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
     "score": null,
     "winner": null,
     "favorite": false
    },
-   "venue": "Suez Stadium",
+   "venue": "Alexandria Stadium",
    "broadcasts": [],
    "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
    "commentator": null,
