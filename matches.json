@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-24T11:49:11Z",
+ "generatedAtUtc": "2026-12-25T11:42:31Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 21
+  "matches": 22
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -49,49 +49,6 @@
  ],
  "errors": [],
  "matches": [
-  {
-   "id": "tsdb-2561187",
-   "league": {
-    "slug": "egy.1",
-    "name": "Egyptian Premier League",
-    "nameAr": "الدوري المصري الممتاز"
-   },
-   "kickoffUtc": "2026-12-24T15:00:00Z",
-   "status": {
-    "state": "pre",
-    "detail": null,
-    "completed": false
-   },
-   "home": {
-    "name": "Al Ittihad Alexandria",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "away": {
-    "name": "ZED",
-    "nameAr": null,
-    "abbr": null,
-    "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-    "score": null,
-    "winner": null,
-    "favorite": false
-   },
-   "venue": "Alexandria Stadium",
-   "broadcasts": [],
-   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
-   "commentator": null,
-   "quality": null,
-   "lineups": null,
-   "source": {
-    "name": "TheSportsDB (free)",
-    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
-   },
-   "partialData": true
-  },
   {
    "id": "espn-401878737",
    "league": {
@@ -525,6 +482,49 @@
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=200"
    }
+  },
+  {
+   "id": "tsdb-2561190",
+   "league": {
+    "slug": "egy.1",
+    "name": "Egyptian Premier League",
+    "nameAr": "الدوري المصري الممتاز"
+   },
+   "kickoffUtc": "2026-12-27T15:00:00Z",
+   "status": {
+    "state": "pre",
+    "detail": null,
+    "completed": false
+   },
+   "home": {
+    "name": "El Gouna",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "away": {
+    "name": "Ghazl El Mahalla",
+    "nameAr": null,
+    "abbr": null,
+    "logo": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
+    "score": null,
+    "winner": null,
+    "favorite": false
+   },
+   "venue": "Khaled Bichara Stadium",
+   "broadcasts": [],
+   "broadcastNote": "مصدر مجاني محدود: القنوات والتشكيلات غير متاحة للدوري المصري حاليًا، وقد تكون قائمة المباريات غير مكتملة.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "TheSportsDB (free)",
+    "url": "https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id=4829"
+   },
+   "partialData": true
   },
   {
    "id": "espn-401879195",
@@ -1095,6 +1095,48 @@
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=200"
+   }
+  },
+  {
+   "id": "espn-401879182",
+   "league": {
+    "slug": "eng.1",
+    "name": "Premier League",
+    "nameAr": "الدوري الإنجليزي الممتاز"
+   },
+   "kickoffUtc": "2027-01-01T20:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Leeds United",
+    "nameAr": "ليدز يونايتد",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Everton",
+    "nameAr": "إيفرتون",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Elland Road",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101&limit=200"
    }
   }
  ]
