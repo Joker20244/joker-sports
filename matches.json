@@ -1,5 +1,5 @@
 {
- "generatedAtUtc": "2026-12-31T12:36:21Z",
+ "generatedAtUtc": "2027-01-01T13:02:56Z",
  "windowDays": 8,
  "displayTimezone": "Africa/Cairo",
  "leagues": [
@@ -40,7 +40,7 @@
   }
  ],
  "counts": {
-  "matches": 60
+  "matches": 62
  },
  "notes": [
   "المعلق وجودة البث لا تعلنهما مصادر البيانات المدمجة (ESPN وTheSportsDB)، فيظهران كـ«غير معلن» بدل التخمين.",
@@ -852,6 +852,18 @@
      "type": "TV",
      "region": "us",
      "lang": "en"
+    },
+    {
+     "media": "Peacock",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Universo",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
     }
    ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
@@ -1284,7 +1296,20 @@
     "favorite": false
    },
    "venue": "Stamford Bridge",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "USA Net",
+     "type": "TV",
+     "region": "us",
+     "lang": "en"
+    },
+    {
+     "media": "Universo",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -1625,7 +1650,14 @@
     "favorite": false
    },
    "venue": "Etihad Stadium",
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "media": "Peacock",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
    "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
    "commentator": null,
    "quality": null,
@@ -2947,6 +2979,97 @@
    "source": {
     "name": "ESPN",
     "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270107&limit=200"
+   }
+  },
+  {
+   "id": "espn-401884691",
+   "league": {
+    "slug": "ger.1",
+    "name": "Bundesliga",
+    "nameAr": "الدوري الألماني"
+   },
+   "kickoffUtc": "2027-01-08T19:30Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Borussia Dortmund",
+    "nameAr": "بوروسيا دورتموند",
+    "abbr": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Mainz",
+    "nameAr": null,
+    "abbr": "M05",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Signal Iduna Park",
+   "broadcasts": [],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20270108&limit=200"
+   }
+  },
+  {
+   "id": "espn-401882742",
+   "league": {
+    "slug": "esp.1",
+    "name": "La Liga",
+    "nameAr": "الدوري الإسباني"
+   },
+   "kickoffUtc": "2027-01-08T20:00Z",
+   "status": {
+    "state": "pre",
+    "detail": "Scheduled",
+    "completed": false
+   },
+   "home": {
+    "name": "Elche",
+    "nameAr": "إلتشي",
+    "abbr": "ELC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "away": {
+    "name": "Getafe",
+    "nameAr": "خيتافي",
+    "abbr": "GET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "score": "0",
+    "winner": false,
+    "favorite": false
+   },
+   "venue": "Estadio Martínez Valero",
+   "broadcasts": [
+    {
+     "media": "ESPN+",
+     "type": "STREAMING",
+     "region": "us",
+     "lang": "en"
+    }
+   ],
+   "broadcastNote": "قنوات السوق الأمريكي كما يعلنها المصدر؛ الناقل في مصر والمنطقة العربية غير متاح من هذا المصدر.",
+   "commentator": null,
+   "quality": null,
+   "lineups": null,
+   "source": {
+    "name": "ESPN",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270108&limit=200"
    }
   }
  ]
